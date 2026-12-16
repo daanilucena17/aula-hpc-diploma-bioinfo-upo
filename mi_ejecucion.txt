@@ -1,0 +1,10 @@
+SCRIPT EJECUTADO: verificar.sh
+COMANDO PARA ENVIAR EL TRABAJO: sbatch ./scripts/verificar.sh                    
+IDENTIFICADOR DE TRABAJO: 5
+SALIDA OBTENIDA AL CONSULTAR EL ESTADO:  JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+CONTENIDO DEL FICHERO GENERADO: PARTITION AVAIL  TIMELIMIT  NODES  STATE NODELIST
+docencia*    up      10:00      1  alloc aula01
+slurm-wlm 26.05.4
+blastn: 2.17.0+
+ Package: blast 2.17.0, build Mar  9 2026 01:26:22
+Vuelve a ejecutar esta prueba cuando la cola esté vacía
